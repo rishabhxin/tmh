@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-minute-health-directory.origin-group-7185.chatgpt.site/sitemap.xml
