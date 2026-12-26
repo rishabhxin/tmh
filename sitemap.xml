@@ -1,162 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/</loc>
+       <loc>https://health.the-minute.com/</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>1.0000</priority>
   </url>
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/doctors.html</loc>
+       <loc>https://health.the-minute.com/doctors</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/clinics.html</loc>
+       <loc>https://health.the-minute.com/specialities</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/doctor-profile.html</loc>
+       <loc>https://health.the-minute.com/clinics</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/clinic-profile.html</loc>
+       <loc>https://health.the-minute.com/services</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities.html</loc>
+       <loc>https://health.the-minute.com/for-doctors</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services.html</loc>
+       <loc>https://health.the-minute.com/about</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/about.html</loc>
+       <loc>https://health.the-minute.com/privacy</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/contact.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/for-doctors.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/privacy.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/terms.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/general-physician.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/dentist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/dermatologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/cardiologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/gynaecologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/paediatrician.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/orthopaedic.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/psychologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/psychiatrist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/physiotherapist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/ophthalmologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/ent-specialist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/neurologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/gastroenterologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/urologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/nutritionist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/endocrinologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/pulmonologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/oncologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/rheumatologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/nephrologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/sexologist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/speech-therapist.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/homeopathy.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/specialities/ayurveda.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/doctor-consultation.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/dental-care.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/mental-health.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/physiotherapy.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/diagnostic-tests.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/health-checkups.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/eye-care.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/womens-health.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/child-healthcare.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/nutrition-diet.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/home-healthcare.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/preventive-healthcare.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/skin-hair-care.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/senior-citizen-care.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/rehabilitation.html</loc>
-  </url>
-  <url>
-    <loc>https://the-minute-health-directory.origin-group-7185.chatgpt.site/services/speech-occupational-therapy.html</loc>
+       <loc>https://health.the-minute.com/terms</loc>
+       <lastmod>2026-12-26T16:45:04+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
 </urlset>
