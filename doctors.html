@@ -417,6 +417,39 @@
                   <a href="doctor-profile.html" class="btn soft">View Profile</a>
                 </div>
               </article>
+
+              <!-- ===================================
+                   ADVERTISEMENT: DOCTOR SEARCH RESULTS
+                   Position: After the 3rd organic doctor listing (full-width inside #doctor-list)
+                   Recommended size: 1200 x 250 px (desktop), 600 x 220 px (optional mobile)
+                   Change href, srcset, img src, and alt text below.
+                   To remove: delete or comment out this entire <aside>.
+              ==================================== -->
+              <aside class="ad-banner ad-doctor-search" aria-label="Sponsored advertisement">
+                <span class="ad-label">SPONSORED</span>
+                <a
+                  class="ad-link"
+                  href="https://the-minute.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <picture>
+                    <!-- Optional mobile banner: remove or comment out this <source> to use the desktop image on mobile -->
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="/images/ads/doctor-search-mobile.webp"
+                    >
+                    <img
+                      src="/images/ads/ad1.png"
+                      alt="Sponsored diagnostic and health checkup offer"
+                      width="1200"
+                      height="250"
+                      loading="lazy"
+                      decoding="async"
+                    >
+                  </picture>
+                </a>
+              </aside>
             </div>
 
             <div id="no-results">
@@ -443,14 +476,10 @@
       <div class="wrap">
         <div class="footer-grid">
           <div>
-            <a class="brand" href="index.html">
-              <img src="assets/logo/mark.svg" width="40" height="40" alt="">
-              <span>The Minute <em>Health</em></span>
-            </a>
+            <a class="brand" href="/index.html">
+          <img src="/assets/logo/tmhlogo.png" alt="The Minute Health" class="custom-logo">
+        </a>
             <p>Care starts with the right connection.</p>
-            <a href="https://corporation.the-minute.com/" target="_blank" rel="noopener">
-              Part of The Minute Corporation.
-            </a>
           </div>
 
           <div>

@@ -364,6 +364,38 @@ Sunday · Closed</p>
           </aside>
         </div>
 
+        <!-- ===================================
+             ADVERTISEMENT: DOCTOR PROFILE
+             Recommended size: 728 x 250 px (desktop), 600 x 250 px (optional mobile)
+             Change href, srcset, img src, and alt text below.
+             To remove: delete or comment out this entire <section>.
+        ==================================== -->
+        <section class="ad-banner ad-doctor-profile" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <a
+            class="ad-link"
+            href="https://the-minute.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <picture>
+              <!-- Optional mobile banner: remove or comment out this <source> to use the desktop image on mobile -->
+              <source
+                media="(max-width: 600px)"
+                srcset="/images/ads/doctor-profile-mobile.webp"
+              >
+              <img
+                src="/images/ads/ad1.png"
+                alt="Sponsored healthcare service"
+                width="728"
+                height="250"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
+          </a>
+        </section>
+
         <section class="block">
           <div class="section-head">
             <h2>Similar professionals</h2>
@@ -439,14 +471,10 @@ Sunday · Closed</p>
       <div class="wrap">
         <div class="footer-grid">
           <div>
-            <a class="brand" href="index.html">
-              <img src="assets/logo/mark.svg" width="40" height="40" alt="">
-              <span>The Minute <em>Health</em></span>
-            </a>
+            <a class="brand" href="/index.html">
+          <img src="/assets/logo/tmhlogo.png" alt="The Minute Health" class="custom-logo">
+        </a>
             <p>Care starts with the right connection.</p>
-            <a href="https://corporation.the-minute.com/" target="_blank" rel="noopener">
-              Part of The Minute Corporation.
-            </a>
           </div>
 
           <div>

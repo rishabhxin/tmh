@@ -458,6 +458,16 @@ document.addEventListener("DOMContentLoaded", () => {
         visible.forEach((card) => list.append(card));
       }
 
+      // Keep the static sponsored banner positioned after the 3rd visible organic doctor card
+      const searchAd = $(".ad-doctor-search", list);
+      if (searchAd) {
+        searchAd.classList.toggle("is-filtered-out", visible.length === 0);
+        if (visible.length > 0) {
+          const anchorCard = visible[Math.min(2, visible.length - 1)];
+          anchorCard.after(searchAd);
+        }
+      }
+
       if (countEl) {
         countEl.textContent = `${visible.length} ${visible.length === 1 ? "professional" : "professionals"}`;
       }

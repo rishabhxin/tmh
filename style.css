@@ -3139,3 +3139,149 @@ footer {
   grid-column: 1 / -1;
   margin-bottom: 0;
 }
+
+/* ======================= 13. STATIC ADVERTISEMENT BANNERS ======================= */
+.ad-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.ad-label {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--gray);
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 4px 8px;
+  user-select: none;
+}
+
+.ad-link {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--tint);
+  transition:
+    box-shadow 0.22s ease,
+    border-color 0.22s ease,
+    transform 0.22s ease;
+}
+
+.ad-link:hover {
+  border-color: #c1d8cd;
+  box-shadow: 0 7px 24px #174b3b12;
+  transform: translateY(-1px);
+}
+
+.ad-link:focus-visible {
+  outline: 3px solid #37a780;
+  outline-offset: 4px;
+}
+
+.ad-banner picture {
+  display: block;
+  width: 100%;
+}
+
+.ad-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Placement 1: Homepage Hero Banner (1200 x 350) */
+.ad-home-hero {
+  margin-top: clamp(28px, 3vw, 44px);
+  margin-bottom: 0;
+}
+
+.ad-home-hero + .speciality-section {
+  padding-top: clamp(36px, 3.5vw, 56px);
+}
+
+/* Placement 2: Homepage Feed Banner (1200 x 300) */
+.ad-home-feed {
+  margin-top: 0;
+  margin-bottom: clamp(44px, 4.8vw, 72px);
+}
+
+/* Placement 3: Doctor Search Results Banner (1200 x 250) */
+#doctor-list > .ad-doctor-search {
+  grid-column: 1 / -1;
+}
+
+.ad-doctor-search {
+  padding: 14px;
+  margin-block: 4px;
+  border-radius: var(--radius);
+  background: var(--tint);
+  border: 1px dashed #c8d8cf;
+}
+
+.ad-doctor-search .ad-label {
+  background: var(--white);
+  color: var(--dark);
+  border-color: #cddcd4;
+}
+
+.ad-doctor-search .ad-link {
+  border-radius: calc(var(--radius) - 6px);
+  background: var(--white);
+}
+
+/* Placement 4: Speciality Page Banner (1200 x 300) */
+.ad-speciality {
+  margin-top: clamp(24px, 2.6vw, 34px);
+  margin-bottom: 0;
+}
+
+/* Placement 5: Doctor Profile Banner (728 x 250) */
+.ad-doctor-profile {
+  width: 100%;
+  max-width: 728px;
+  margin-inline: auto;
+  margin-top: clamp(28px, 3vw, 40px);
+  margin-bottom: 0;
+}
+
+@media (max-width: 760px) {
+  .ad-home-hero {
+    margin-top: 24px;
+  }
+
+  .ad-home-feed {
+    margin-bottom: 36px;
+  }
+
+  .ad-doctor-search {
+    padding: 10px;
+  }
+
+  .ad-speciality {
+    margin-top: 20px;
+  }
+
+  .ad-doctor-profile {
+    margin-top: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ad-link:hover {
+    transform: none;
+  }
+}

@@ -184,6 +184,38 @@
           <img class="object" src="../assets/specialities/17.webp" alt="Pulmonologist">
         </div>
 
+        <!-- ===================================
+             ADVERTISEMENT: SPECIALITY PAGE
+             Recommended size: 1200 x 300 px (desktop), 600 x 250 px (optional mobile)
+             Change href, srcset, img src, and alt text below.
+             To remove: delete or comment out this entire <section>.
+        ==================================== -->
+        <section class="ad-banner ad-speciality" aria-label="Advertisement">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <a
+            class="ad-link"
+            href="https://example.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <picture>
+              <!-- Optional mobile banner: remove or comment out this <source> to use the desktop image on mobile -->
+              <source
+                media="(max-width: 600px)"
+                srcset="/images/ads/speciality-banner-mobile.webp"
+              >
+              <img
+                src="/images/ads/ad1.png"
+                alt="Sponsored speciality healthcare banner"
+                width="1200"
+                height="300"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
+          </a>
+        </section>
+
         <div class="catalog-controls">
           <label class="finder">
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5" /><path d="m16 16 5 5" /></svg>
@@ -368,14 +400,10 @@
       <div class="wrap">
         <div class="footer-grid">
           <div>
-            <a class="brand" href="../index.html">
-              <img src="../assets/logo/mark.svg" width="40" height="40" alt="">
-              <span>The Minute <em>Health</em></span>
-            </a>
+            <a class="brand" href="/index.html">
+          <img src="/assets/logo/tmhlogo.png" alt="The Minute Health" class="custom-logo">
+        </a>
             <p>Care starts with the right connection.</p>
-            <a href="https://corporation.the-minute.com/" target="_blank" rel="noopener">
-              Part of The Minute Corporation.
-            </a>
           </div>
 
           <div>
