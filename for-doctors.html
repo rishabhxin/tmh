@@ -4,24 +4,31 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- SEO | Change the domain in the HTML, robots.txt and sitemap.xml before publishing on another domain. -->
-    <title>List your practice | The Minute Health</title>
-    <meta name="description" content="Try the frontend-only registration enquiry for healthcare professionals.">
-    <meta name="keywords" content="List your practice, The Minute Health, healthcare directory">
+    <title>For Doctors | Grow Your Practice with The Minute Health</title>
+    <meta
+      name="description"
+      content="Join The Minute Health to build your digital presence, showcase your medical speciality and help patients discover your practice."
+    >
     <meta name="robots" content="index,follow">
     <link rel="canonical" href="https://health.the-minute.com/for-doctors">
 
     <meta property="og:site_name" content="The Minute Health">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_IN">
-    <meta property="og:title" content="List your practice | The Minute Health">
-    <meta property="og:description" content="Try the frontend-only registration enquiry for healthcare professionals.">
+    <meta property="og:title" content="For Doctors | Grow Your Practice with The Minute Health">
+    <meta
+      property="og:description"
+      content="Join The Minute Health to build your digital presence, showcase your medical speciality and help patients discover your practice."
+    >
     <meta property="og:url" content="https://health.the-minute.com/for-doctors">
     <meta property="og:image" content="https://health.the-minute.com/assets/consultation.webp">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="List your practice | The Minute Health">
-    <meta name="twitter:description" content="Try the frontend-only registration enquiry for healthcare professionals.">
+    <meta name="twitter:title" content="For Doctors | Grow Your Practice with The Minute Health">
+    <meta
+      name="twitter:description"
+      content="Join The Minute Health to build your digital presence, showcase your medical speciality and help patients discover your practice."
+    >
     <meta name="twitter:image" content="https://health.the-minute.com/assets/consultation.webp">
 
     <script type="application/ld+json">
@@ -38,7 +45,7 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "List your practice",
+            "name": "For Doctors",
             "item": "https://health.the-minute.com/for-doctors"
           }
         ]
@@ -46,15 +53,18 @@
     </script>
 
     <meta name="theme-color" content="#ffffff">
-    <link rel="icon" type="image/svg+xml" href="/assets/logo/tm_fav.png">
+    <link rel="icon" type="image/png" href="assets/logo/tm_fav.png">
     <link rel="preload" href="assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="for-doctors.css">
     <script defer src="script.js"></script>
+    <script defer src="for-doctors.js"></script>
   </head>
 
   <body data-page="for-doctors" data-root="">
     <a class="skip-link" href="#main">Skip to content</a>
 
+    <!-- SECTION 1: EXISTING NAVIGATION -->
     <header>
       <div class="wrap navbar">
         <a class="brand" href="index.html">
@@ -127,7 +137,7 @@
             </div>
           </div>
 
-          <a href="for-doctors.html" class="active">For Doctors</a>
+          <a href="for-doctors.html" class="active" aria-current="page">For Doctors</a>
         </nav>
 
         <div class="nav-actions">
@@ -156,153 +166,309 @@
     </header>
 
     <main id="main">
-      <div class="wrap">
-        <nav aria-label="Breadcrumb" class="crumbs">
-          <a href="index.html">Home</a>
-          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6" /></svg>
-          <span aria-current="page">For Doctors</span>
-        </nav>
+      <!-- SECTION 2: HERO -->
+      <section class="fd-hero-section" aria-labelledby="hero-title">
+        <div class="fd-wrap">
+          <div class="fd-hero">
+            <div class="fd-hero-top">
+              <img class="fd-hero-mark" src="assets/logo/tm_fav.png" alt="" width="28" height="28">
+              <h1 id="hero-title">Your practice deserves to be discovered.</h1>
+              <p class="fd-hero-lead">
+                Build your digital presence with The Minute Health. Help patients discover your
+                speciality, explore your practice and connect with you.
+              </p>
+              <div class="fd-hero-actions">
+                <a href="#register-practice" class="fd-btn fd-btn--dark" data-scroll-to="#register-practice">
+                  Join The Minute as a Doctor
+                </a>
+                <a href="#benefits" class="fd-btn fd-btn--ghost" data-scroll-to="#benefits">
+                  Explore Benefits
+                </a>
+              </div>
+            </div>
 
-        <div class="form-layout">
-          <section>
-            <h1>Make your practice easier to discover.</h1>
-            <p class="lead">Help patients find your speciality, consultation details and practice location.</p>
-            <img
-              class="form-photo"
-              src="assets/images/1.webp"
-              alt="Doctor talking to a patient"
-              loading="lazy"
-              decoding="async"
-            >
-          </section>
+            <picture class="fd-hero-media">
+              <source media="(max-width: 700px)" srcset="assets/consultation-sm.webp">
+              <img
+                src="/assets/fd-hero.png"
+                width="1536"
+                height="1024"
+                fetchpriority="high"
+                decoding="async"
+                alt="Doctor consulting a patient in a bright modern clinic"
+              >
+            </picture>
+          </div>
+        </div>
+      </section>
 
-          <div class="card panel">
-            <h2>List your practice</h2>
+      <!-- SECTION 3: INTRODUCTION -->
+      <section class="fd-section" aria-labelledby="intro-title">
+        <div class="fd-wrap">
+          <div class="fd-intro fd-reveal">
+            <div>
+              <h2 id="intro-title">Your practice. A wider digital presence.</h2>
+              <a href="INSERT_GOOGLE_FORM_URL_HERE" class="fd-btn fd-btn--dark" data-doctor-register-cta>
+                Get Started
+              </a>
+            </div>
+            <p>
+              The Minute Health is building a healthcare discovery platform that helps patients find
+              doctors, clinics and healthcare services. Create your professional presence and make
+              your practice easier to discover.
+            </p>
+          </div>
+        </div>
+      </section>
 
-            <form
-              id="enquiry"
-              data-invalid="Enter a valid value."
-              data-photo="Choose a JPG, PNG or WebP file up to 5 MB."
-              class="form-grid"
-              action="#"
-              autocomplete="off"
-            >
-              <label>
-                Full name
-                <input type="text" minlength="2" pattern=".*\S.*" maxlength="120" required>
-              </label>
-
-              <label>
-                Speciality
-                <select required>
-                  <option value="">Select speciality</option>
-                  <option value="General Physician">General Physician</option>
-                  <option value="Dentist">Dentist</option>
-                  <option value="Dermatologist">Dermatologist</option>
-                  <option value="Cardiologist">Cardiologist</option>
-                  <option value="Gynaecologist">Gynaecologist</option>
-                  <option value="Paediatrician">Paediatrician</option>
-                  <option value="Orthopaedic">Orthopaedic</option>
-                  <option value="Psychologist">Psychologist</option>
-                  <option value="Psychiatrist">Psychiatrist</option>
-                  <option value="Physiotherapist">Physiotherapist</option>
-                  <option value="Ophthalmologist">Ophthalmologist</option>
-                  <option value="ENT Specialist">ENT Specialist</option>
-                  <option value="Neurologist">Neurologist</option>
-                  <option value="Gastroenterologist">Gastroenterologist</option>
-                  <option value="Urologist">Urologist</option>
-                  <option value="Nutritionist">Nutritionist</option>
-                  <option value="Endocrinologist">Endocrinologist</option>
-                  <option value="Pulmonologist">Pulmonologist</option>
-                  <option value="Oncologist">Oncologist</option>
-                  <option value="Rheumatologist">Rheumatologist</option>
-                  <option value="Nephrologist">Nephrologist</option>
-                  <option value="Sexologist">Sexologist</option>
-                  <option value="Speech Therapist">Speech Therapist</option>
-                  <option value="Homeopathy">Homeopathy</option>
-                  <option value="Ayurveda">Ayurveda</option>
-                </select>
-              </label>
-
-              <label>
-                Qualifications
-                <input type="text" minlength="2" maxlength="120" required>
-              </label>
-
-              <label>
-                Medical registration number
-                <input type="text" minlength="3" maxlength="120" required>
-              </label>
-
-              <label>
-                Clinic name
-                <input type="text" minlength="2" maxlength="120" required>
-              </label>
-
-              <label>
-                Clinic address
-                <input type="text" minlength="6" maxlength="120" required>
-              </label>
-
-              <label>
-                Email address
-                <input type="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" maxlength="120" required>
-              </label>
-
-              <label>
-                Phone number
-                <input
-                  type="tel"
-                  pattern="(?:\+91(?: |-)?)?[0-9]{10}"
-                  title="Enter 10 digits, optionally prefixed by +91"
-                  placeholder="10-digit number"
-                  maxlength="120"
-                  required
+      <!-- SECTION 4: THREE KEY BENEFITS -->
+      <section id="benefits" class="fd-section fd-section--tight-top" aria-label="Key benefits">
+        <div class="fd-wrap">
+          <div class="fd-bento">
+            <article class="fd-card fd-card--wide fd-reveal">
+              <div class="fd-card-copy">
+                <h3>Get Discovered</h3>
+                <p>Help patients discover your practice based on your speciality and location.</p>
+              </div>
+              <div class="fd-card-media">
+                <img
+                  src="assets/images/1.webp"
+                  width="376"
+                  height="248"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Doctor speaking with a patient during an in-clinic consultation"
                 >
-              </label>
+              </div>
+            </article>
 
-              <label>
-                Years of experience
-                <input type="number" min="0" max="80" step="1" required>
-              </label>
+            <article class="fd-card fd-card--green fd-reveal">
+              <h3 style="color: white;">Build Your Digital Profile</h3>
+              <p style="color: white;">Showcase your qualifications, experience, clinic details and consultation information.</p>
+            </article>
 
-              <label>
-                Profile photograph (optional)
-                <input type="file" accept="image/jpeg,image/png,image/webp">
-                <small>JPG, PNG or WebP, up to 5 MB</small>
-              </label>
+            <article class="fd-card fd-card--dark fd-reveal">
+              <h3 style="color: white;">Connect With Patients</h3>
+              <p style="color: white;">Make it easier for potential patients to find your practice and reach out.</p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-              <label class="full">
-                Additional information (optional)
-                <textarea maxlength="1000" rows="4"></textarea>
-              </label>
+      <!-- SECTION 5: YOUR DIGITAL PRACTICE -->
+      <section class="fd-section" aria-labelledby="practice-title">
+        <div class="fd-wrap">
+          <div class="fd-practice">
+            <div class="fd-practice-head fd-reveal">
+              <h2 id="practice-title">Everything patients need to know about your practice.</h2>
+            </div>
 
-              <button type="submit" class="btn full">Submit Enquiry</button>
-            </form>
+            <div class="fd-profile-stage fd-reveal">
+              <article class="fd-profile-ui" aria-label="Doctor profile layout preview">
+                <div class="fd-profile-header">
+                  <div class="fd-profile-avatar">
+                    <img
+                      src="assets/images/1.webp"
+                      width="376"
+                      height="248"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Sample placement for a doctor's profile photograph"
+                    >
+                  </div>
+                  <div>
+                    <span class="fd-profile-spec">Medical Speciality</span>
+                    <h3>Doctor's Name</h3>
+                    <p class="fd-profile-meta">Qualifications &middot; Years of experience</p>
+                  </div>
+                </div>
 
-            <div id="confirmation" tabindex="-1">
-              <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 13 5 5L20 6" /></svg>
-              <h3>Demo enquiry complete</h3>
-              <p>Your details passed the form checks. Nothing was sent to a server or saved.</p>
-              <button type="button" class="btn soft">Start again</button>
+                <div class="fd-profile-grid">
+                  <div>
+                    <span class="fd-field-label">Clinic</span>
+                    <span class="fd-field-value">Clinic Name</span>
+                    <span class="fd-field-sub">Clinic address, locality and city</span>
+                  </div>
+                  <div>
+                    <span class="fd-field-label">Consultation</span>
+                    <span class="fd-field-value">Visiting Days &amp; Hours</span>
+                    <span class="fd-field-sub">Consultation mode and fee</span>
+                  </div>
+                </div>
+
+                <div class="fd-profile-footer">
+                  <div>
+                    <span class="fd-field-label">Contact</span>
+                    <span class="fd-field-sub">Direct phone and clinic directions</span>
+                  </div>
+                  <div class="fd-profile-actions" aria-hidden="true">
+                    <span class="fd-ui-pill fd-ui-pill--solid">Call Clinic</span>
+                    <span class="fd-ui-pill">Directions</span>
+                  </div>
+                </div>
+              </article>
             </div>
           </div>
         </div>
-      </div>
+      </section>
+
+      <!-- SECTION 6: BUILT FOR EVERY SPECIALITY -->
+      <section class="fd-section" aria-labelledby="specialities-title">
+        <div class="fd-wrap">
+          <div class="fd-spec-head fd-reveal">
+            <h2 id="specialities-title">Every speciality deserves to be discovered.</h2>
+            <a class="fd-spec-link" href="specialities.html">View all</a>
+          </div>
+
+          <div class="fd-spec-grid fd-reveal">
+            <a class="fd-spec-card" href="specialities/general-physician.html">
+              <img src="assets/specialities/1.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>General Physician</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/dentist.html">
+              <img src="assets/specialities/2.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Dentist</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/dermatologist.html">
+              <img src="assets/specialities/3.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Dermatologist</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/cardiologist.html">
+              <img src="assets/specialities/4.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Cardiologist</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/gynaecologist.html">
+              <img src="assets/specialities/5.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Gynaecologist</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/paediatrician.html">
+              <img src="assets/specialities/6.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Paediatrician</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/orthopaedic.html">
+              <img src="assets/specialities/7.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Orthopaedic</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/psychologist.html">
+              <img src="assets/specialities/8.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Psychologist</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/psychiatrist.html">
+              <img src="assets/specialities/10.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Psychiatrist</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/physiotherapist.html">
+              <img src="assets/specialities/25.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Physiotherapist</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/ophthalmologist.html">
+              <img src="assets/specialities/9.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>Ophthalmologist</span>
+            </a>
+            <a class="fd-spec-card" href="specialities/ent-specialist.html">
+              <img src="assets/specialities/11.webp" alt="" width="40" height="40" loading="lazy" decoding="async">
+              <span>ENT Specialist</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: HOW IT WORKS -->
+      <section class="fd-section" aria-labelledby="how-title">
+        <div class="fd-wrap">
+          <h2 id="how-title" class="fd-steps-title fd-reveal">How it works</h2>
+
+          <ol class="fd-steps fd-reveal">
+            <li class="fd-step">
+              <span class="fd-step-num" aria-hidden="true">01</span>
+              <h3>Register</h3>
+              <p>Share your professional and clinic details through our registration form.</p>
+            </li>
+            <li class="fd-step">
+              <span class="fd-step-num" aria-hidden="true">02</span>
+              <h3>Profile Verification</h3>
+              <p>Our team reviews your submitted professional information before onboarding.</p>
+            </li>
+            <li class="fd-step">
+              <span class="fd-step-num" aria-hidden="true">03</span>
+              <h3>Get Discovered</h3>
+              <p>Build your presence on The Minute Health and help patients find your practice.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- SECTION 8: WHY THE MINUTE HEALTH? -->
+      <section class="fd-section" aria-labelledby="why-title">
+        <div class="fd-wrap">
+          <div class="fd-why fd-reveal">
+            <div class="fd-why-copy">
+              <h2 id="why-title">Healthcare discovery, built around people.</h2>
+              <p>
+                We believe finding the right healthcare professional should be easier. The Minute
+                Health is building a connected healthcare discovery platform for patients, doctors
+                and clinics.
+              </p>
+
+              <ul class="fd-why-list">
+                <li>Designed for independent doctors and clinics.</li>
+                <li>Focused on making healthcare discovery easier.</li>
+                <li>Building a connected healthcare ecosystem.</li>
+              </ul>
+            </div>
+
+            <div class="fd-why-photo">
+              <img
+                src="/assets/fd-hero.png"
+                width="840"
+                height="560"
+                loading="lazy"
+                decoding="async"
+                alt="Doctor interacting with a patient during a clinic consultation"
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: FINAL DOCTOR REGISTRATION CTA -->
+      <section id="register-practice" class="fd-cta-section" aria-labelledby="register-title">
+        <div class="fd-wrap">
+          <div class="fd-cta fd-reveal">
+            <div class="fd-cta-inner">
+              <h2 id="register-title" style="color: white;">Let's grow your practice together.</h2>
+              <p style="color: white;">
+                Join The Minute Health and take the next step towards building your digital
+                presence. Register your practice and let more patients discover your services.
+              </p>
+              <a
+                href="INSERT_GOOGLE_FORM_URL_HERE"
+                class="fd-btn fd-btn--white"
+                data-doctor-register-cta
+              >
+                Register Your Practice
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
+    <!-- SECTION 10: EXISTING FOOTER -->
     <footer>
       <div class="wrap">
         <div class="footer-grid">
           <div>
-            <a class="brand" href="/index.html">
-          <img src="/assets/logo/tmhlogo.png" alt="The Minute Health" class="custom-logo">
-        </a>
+            <a class="brand" href="index.html">
+              <img src="assets/logo/tmhlogo.png" alt="The Minute Health" class="custom-logo">
+            </a>
             <p>Care starts with the right connection.</p>
           </div>
 
           <div>
             <h3>Discover</h3>
+            <a href="index.html">Home</a>
             <a href="doctors.html">Find Doctors</a>
             <a href="specialities.html">Specialities</a>
             <a href="clinics.html">Clinics</a>
@@ -333,6 +499,7 @@
       </div>
     </footer>
 
+    <!-- EXISTING MOBILE NAVIGATION DRAWER -->
     <dialog id="nav-panel" aria-label="Main menu">
       <div class="pair">
         <a class="brand" href="index.html">
@@ -384,7 +551,7 @@
           <a href="services/preventive-healthcare.html">Preventive Healthcare</a>
         </details>
 
-        <a href="for-doctors.html">For Doctors</a>
+        <a href="for-doctors.html" aria-current="page">For Doctors</a>
         <a href="contact.html">Contact</a>
         <a href="saved.html">Saved &amp; recent</a>
       </nav>
